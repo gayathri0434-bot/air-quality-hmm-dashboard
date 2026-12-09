@@ -25,6 +25,19 @@ st.markdown(
     """
 )
 
+st.info("""
+**Understanding Pollution Levels**
+
+The HMM identifies two hidden pollution states
+from daily PM2.5 observations:
+
+🟢 Lower Pollution Level
+
+🔴 Higher Pollution Level
+
+These states are referred to as pollution regimes
+in the HMM methodology.
+""")
 
 # --------------------------------------------------
 # 2. LOAD DATA
